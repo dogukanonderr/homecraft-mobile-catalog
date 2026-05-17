@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Masif Oak Calisma Masasi",
+    "category": "Mobilya",
+    "price": 8450,
+    "description": "Kucuk ev ofisler icin tasarlanmis, sicak ahsap dokulu ve genis yuzeyli modern calisma masasi.",
+    "rating": 4.8,
+    "image": "assets/images/oak_table.png",
+    "tag": "Yeni",
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "name": "Linen Soft Masa Lambasi",
+    "category": "Aydinlatma",
+    "price": 1290,
+    "description": "Yumusak isik veren keten baslikli masa lambasi. Salon, yatak odasi ve okuma kosesi icin uygundur.",
+    "rating": 4.6,
+    "image": "assets/images/linen_lamp.png",
+    "tag": "Populer",
+    "stock": 28
+  },
+  {
+    "id": 3,
+    "name": "Mint Seramik Kahve Seti",
+    "category": "Mutfak",
+    "price": 760,
+    "description": "Dort parcalik pastel tonlu seramik kahve seti. Gunluk kullanim ve hediye icin zarif bir secim.",
+    "rating": 4.7,
+    "image": "assets/images/ceramic_set.png",
+    "tag": "Hediye",
+    "stock": 35
+  },
+  {
+    "id": 4,
+    "name": "Velvet Accent Koltuk",
+    "category": "Mobilya",
+    "price": 11250,
+    "description": "Kadife dokusu ve guclu renk tonu ile yasam alanina karakter katan tekli accent koltuk.",
+    "rating": 4.9,
+    "image": "assets/images/velvet_chair.png",
+    "tag": "Premium",
+    "stock": 8
+  },
+  {
+    "id": 5,
+    "name": "El Orgusu Hasir Sepet",
+    "category": "Dekor",
+    "price": 540,
+    "description": "Battaniye, dergi veya oyuncak saklamak icin kullanilabilen dogal dokulu dekoratif sepet.",
+    "rating": 4.5,
+    "image": "assets/images/woven_basket.png",
+    "tag": "Dogal",
+    "stock": 24
+  },
+  {
+    "id": 6,
+    "name": "Minimal Bitki Standi",
+    "category": "Dekor",
+    "price": 890,
+    "description": "Bitkileri daha gorunur hale getiren, dar alanlarda da rahat kullanilan metal ayakli stand.",
+    "rating": 4.4,
+    "image": "assets/images/plant_stand.png",
+    "tag": "Trend",
+    "stock": 17
+  },
+  {
+    "id": 7,
+    "name": "Pamuk Dokulu Koltuk Sali",
+    "category": "Tekstil",
+    "price": 680,
+    "description": "Serin aksamlarda konfor saglayan, koltuk ve yatak uzerinde dekoratif duran pamuklu sal.",
+    "rating": 4.6,
+    "image": "assets/images/cotton_throw.png",
+    "tag": "Rahat",
+    "stock": 31
+  },
+  {
+    "id": 8,
+    "name": "Stone Form Vazo",
+    "category": "Dekor",
+    "price": 1180,
+    "description": "Tas dokusundan ilham alan modern vazo. Kurutulmus ciceklerle sade ve guclu bir gorunum verir.",
+    "rating": 4.7,
+    "image": "assets/images/stone_vase.png",
+    "tag": "Secili",
+    "stock": 14
+  }
+]
